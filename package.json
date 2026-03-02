@@ -1,0 +1,21 @@
+{
+  "name": "travel-b2b-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel B2B Agent using Hotelbeds TEST APIs (Next.js)",
+  "main": "hotelbeds-auth.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "auth-test": "node hotelbeds-auth.js"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

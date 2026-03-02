@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/api/hotelbeds/search/route": "app/api/hotelbeds/search/route.js"
+}
